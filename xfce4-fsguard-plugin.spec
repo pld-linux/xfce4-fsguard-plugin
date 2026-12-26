@@ -1,12 +1,12 @@
 Summary:	A fsguard plugin for the Xfce panel
 Summary(pl.UTF-8):	Wtyczka fsguard dla panelu Xfce
 Name:		xfce4-fsguard-plugin
-Version:	1.2.0
+Version:	1.2.1
 Release:	1
 License:	BSD
 Group:		X11/Applications
 Source0:	https://archive.xfce.org/src/panel-plugins/xfce4-fsguard-plugin/1.2/%{name}-%{version}.tar.xz
-# Source0-md5:	0d653783014e3be98477508dedb55a51
+# Source0-md5:	b6593d20a713ab7462bb77651cc7d3c4
 URL:		https://goodies.xfce.org/projects/panel-plugins/xfce4-fsguard-plugin
 BuildRequires:	glib2-devel >= 1:2.50.0
 BuildRequires:	gtk+3-devel >= 3.22.0
@@ -60,7 +60,7 @@ rm -rf $RPM_BUILD_ROOT
 %files -f %{name}.lang
 %defattr(644,root,root,755)
 %doc AUTHORS COPYING NEWS README.md
-%attr(755,root,root) %{_libdir}/xfce4/panel/plugins/libfsguard.so
+%{_libdir}/xfce4/panel/plugins/libfsguard.so
 %{_datadir}/xfce4/panel/plugins/fsguard.desktop
 %{_iconsdir}/hicolor/*/*/*.png
 %{_iconsdir}/hicolor/*/*/*.svg
